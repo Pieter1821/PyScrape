@@ -1,0 +1,68 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-*
+
+# Test / coverage / tox
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Mypy
+.mypy_cache/
+dmypy.json
+
+# Logs, databases, and local files
+*.log
+*.sqlite3
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project outputs / large files
+downloads/
+data/
+scraped_data.csv
+data/scraped_data.csv
+*.pdf
+*.doc
+*.docx
+*.txt
+
+# Secrets / env
+.env
+.env.*
+secrets.json
+credentials.json
+
+# Misc
+*.bak
+*.swp
+*.pyc
